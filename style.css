@@ -1,0 +1,138 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d0d0d;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(13, 13, 13, 1)), url('https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=800&q=80');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 60px 0;
+    border-bottom: 3px solid #8b0000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #ff3333;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px #000;
+    margin-bottom: 10px;
+}
+
+header .subtitle {
+    font-style: italic;
+    color: #b0b0b0;
+}
+
+/* Video Section */
+.video-section {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.video-section h2 {
+    color: #ff3333;
+    margin-bottom: 20px;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Story Cards */
+.story-section h2 {
+    color: #ff3333;
+    margin-bottom: 20px;
+    border-left: 5px solid #8b0000;
+    padding-left: 10px;
+}
+
+.story-card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateX(5px);
+    border-color: #ff3333;
+}
+
+.story-card h3 {
+    color: #ff6666;
+    margin-bottom: 10px;
+}
+
+.story-card.highlight {
+    border: 2px solid #00cc66;
+    background-color: #0d261a;
+}
+
+.story-card.highlight h3 {
+    color: #00ff88;
+}
+
+/* Moral Section */
+.moral-section {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.moral-section h2 {
+    color: #00ff88;
+    margin-bottom: 15px;
+}
+
+.moral-box {
+    font-size: 1.2rem;
+    font-style: italic;
+    background-color: #141414;
+    border-left: 5px solid #00cc66;
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    color: #666;
+    font-size: 0.9rem;
+    border-top: 1px solid #222;
+    margin-top: 40px;
+}
